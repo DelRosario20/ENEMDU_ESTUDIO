@@ -1,0 +1,139 @@
+Objetivo:
+Resolver la tarea en STATA, con base a lo aprendido a lo largo de la cursada. Se espera que el alumno entregue un documento con el detalle de cada uno de los cálculos que soporten el desarrollo del tema propuesto, así como el do file con las sentencias que ha utilizado para la consecución de la consigna.
+
+Instrucciones:
+INSTRUCCIONES
+
+A lo largo del parcial aprenderemos a estimar modelos econométricos con datos de corte transversal, tanto en su versión simple como múltiple, utilizando las bases de datos que nos ofrece el texto guía (en su mayoría las de Wooldridge). Esto, con base a los preceptos de la teoría económica, los cuales nos permitirán profundizar sobre la influencia que tienen en el salario, variables como la educación, la antigüedad laboral, la experiencia laboral, el género y el estado civil de las personas.
+
+ 
+
+En dicho sentido, este trabajo de investigación requiere que el estudiante pueda replicar lo aprendido en clase y estime un modelo econométrico probit; con al menos seis variables explicativas, que pueda ser sustentado por la teoría económica para identificar las posibles causas que podrían llevar a una persona en el país a ganar más del salario mínimo vital a nivel nacional. Se deberán usar los microdatos de la Encuesta Nacional de Empleo, Desempleo y Subempleo (ENEMDU) difundida por el Instituto Nacional de Estadísticas y Censos (INEC) acumulados de 2024.
+
+ 
+
+La ENEMDU anual se constituye por 141 variables. Sin embargo, no todas coadyuvan a cumplir con los objetivos del trabajo. Se detalla a continuación las más relevantes que a criterio del investigador bien pudieran ayudar a plantear el modelo a estimar:
+
+Ingreso laboral (ingrl)
+ingreso per cápita (ingpc)
+p51a: Horas de trabajo a la semana
+p15: Cómo se considera
+1= Indígena
+
+2= Afroecuatoriano
+
+3= Negro
+
+4= Mulato
+
+5= Montuvio
+
+6= Mestizo
+
+7= Blanco
+
+8= Otra
+
+p10a: Nivel de instrucción
+1= Ninguno
+
+2= Centro de alfabetización
+
+3= Jardín de infantes
+
+4= Primaria
+
+5= Educación Básica
+
+6= Secundaria
+
+7= Educación Media
+
+8= Superior no universitario
+
+9= Superior Universitario
+
+10= Post-grado
+
+p10b: Año aprobado
+p11: Sabe leer y escribir
+1= Si
+
+2= No
+
+p06: Estado civil
+1= Casado(a)
+
+2= Separado(a)
+
+3= Divorciado(a)
+
+4= Viudo(a)
+
+5= Unión libre
+
+6= Soltero(a)
+
+p03: Edad
+p02: Sexo
+1= Hombre
+
+2= Mujer
+
+p42: Categoría de ocupación
+1= Empleado de gobierno
+
+2= Empleado privado
+
+3= Empleado tercerizado
+
+4= Jornalero o peón
+
+5= Patrono
+
+6= Cuenta Propia
+
+7= Trabajador del hogar no remunerado
+
+8= Trabajador no del hogar no remunerado
+
+9= Ayudante no remunerado de asalariado/jornalero
+
+10= Empleado(a) Doméstico(a)
+
+p45: Cuantos años trabaja
+desempleo: Población con desempleo= 1
+p36: Condición de inactividad
+1= Rentista
+
+2= Jubilado pensión
+
+3= Estudiante
+
+4= Ama de casa
+
+5= Incapacitado
+
+6= Otro
+
+ 
+
+En esta consigna se adjunta los siguientes documentos para que el alumno pueda empezar a desarrollar la tarea de investigación:
+
+Base de datos
+Diccionario de variables
+Para un mayor detalle puede acceder al siguiente enlace:
+
+https://aplicaciones3.ecuadorencifras.gob.ec/BIINEC-war/index.xhtml
+Finalmente, el estudiante deberá resolver la tarea en STATA y entregar un documento con el detalle de cada uno de los cálculos que soporten el desarrollo del tema propuesto, así como el do file con las sentencias que ha utilizado para la consecución de la consigna.  
+
+ 
+
+La defensa del trabajo se realizará en clase y la nota, según corresponda será individual.
+
+Recomendaciones:
+Recuerda sustentar tus respuestas en base al contenido del texto guía, compendio o nota de clase correspondiente.
+Revise la gramática y ortografía.
+Organice las ideas que vaya a utilizar
+Tome en cuenta los parámetros y tiempos establecidos.
+Revise la rúbrica de evaluación.
